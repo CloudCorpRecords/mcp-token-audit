@@ -1,0 +1,51 @@
+{
+  "name": "@reneturcios/mcp-token-audit",
+  "version": "1.0.0",
+  "description": "Audit the context-token cost of MCP server tools: per-tool token estimates, bloated descriptions, budget warnings for Claude Code, Cursor and Codex setups. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mcp-token-audit": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/mcp-token-audit.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/mcp-token-audit#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/mcp-token-audit/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tokens",
+    "context-window",
+    "audit",
+    "cli",
+    "developer-tools",
+    "claude-code",
+    "cursor",
+    "codex",
+    "mcp-server",
+    "optimization"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
